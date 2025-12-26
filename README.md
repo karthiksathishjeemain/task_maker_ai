@@ -1,4 +1,4 @@
-# AI Agentic Assistant with Clarifier
+# AI Agentic Assistant 
 
 A web-based chat assistant with a React frontend and FastAPI backend. It supports real-time WebSocket communication, tool-based function calling, and an interactive clarifier that asks follow-up questions one at a time when user requests are ambiguous.
 
